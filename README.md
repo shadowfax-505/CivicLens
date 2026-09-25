@@ -1,5 +1,4 @@
 # CivicLens
-<<<<<<< HEAD
 
 CivicLens is a citizen-powered public project verification platform built with Laravel. It compares official progress reports with citizen verification, calculates the transparency gap, and flags suspicious public works for audit.
 
@@ -45,6 +44,3 @@ npm run dev
 ## Research Angle
 
 CivicLens can support academic work on citizen-centric public infrastructure transparency using crowdsourced verification and rule-based anomaly detection.
-=======
-Powered Public Project Verification Platform
->>>>>>> 08ebaaaa888738837b110d24ad2f37962b03effe
